@@ -2348,7 +2348,7 @@
     }
     .articles-section .jo-overview-pagination-container {
       margin-bottom: 38px;
-    }
+  }
   .blog-single-content table {
     font-size: 14px;
   }
@@ -2616,5 +2616,6 @@
     font-size: 24px;
     letter-spacing: -0.6px;
   }
-}
+  }
 
+ 
