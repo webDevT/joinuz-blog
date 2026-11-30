@@ -1,0 +1,704 @@
+/* Cluster page — Figma Site header 4890:44860 / mobile 4935:24096 */
+.cluster-hero {
+  margin-top: 60px;
+  margin-bottom: 0;
+}
+.cluster-hero__inner {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 449px;
+  padding: 0 50px;
+  overflow: hidden;
+  /* Red on ::before so border-radius AA doesn't bleed parent bg at photo corner */
+  background: transparent;
+  border-radius: 25px;
+}
+.cluster-hero__inner:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #E41B23;
+  pointer-events: none;
+}
+.cluster-hero__content {
+  position: relative;
+  z-index: 1;
+  width: 750px;
+  max-width: 53%;
+}
+.cluster-hero__title {
+  margin: 0 0 20px;
+  color: #fff;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 50px;
+}
+.cluster-hero__text {
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 27px;
+}
+.cluster-hero__media {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 60.283%; /* 850/1410 */
+  width: 49.645%; /* 700/1410 */
+  aspect-ratio: 1 / 1;
+  height: auto;
+  border-radius: 50%;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-transform: translateY(-50%);
+      -ms-transform: translateY(-50%);
+          transform: translateY(-50%);
+}
+.cluster-hero__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+.cluster-hero__image--mobile {
+  display: none;
+}
+@media (max-width: 1200px) {
+  .cluster-hero__inner {
+    height: 380px;
+    padding: 0 40px;
+  }
+  .cluster-hero__content {
+    max-width: 48%;
+  }
+  .cluster-hero__title {
+    font-size: 32px;
+    line-height: 42px;
+  }
+  .cluster-hero__text {
+    font-size: 18px;
+    line-height: 26px;
+  }
+}
+@media (max-width: 991px) {
+  /* .blog-overview margin-top:65 only clears fixed header; margin on hero collapses */
+  .cluster-hero {
+    margin-top: 0;
+    padding-top: 32px;
+  }
+  .cluster-hero__inner {
+    height: auto;
+    min-height: 360px;
+    padding: 40px;
+  }
+  .cluster-hero__content {
+    max-width: 46%;
+  }
+  .cluster-hero__media {
+    top: 50%;
+    left: auto;
+    right: -11%;
+    width: 62%;
+    -webkit-transform: translateY(-50%);
+        -ms-transform: translateY(-50%);
+            transform: translateY(-50%);
+  }
+}
+@media (max-width: 768px) {
+  /* Figma 360: gutters 16, hero 328×500, hero→crumbs 24
+     margin-top collapses into .blog-overview (65px clears fixed header) → use padding */
+  .cluster-hero {
+    margin-top: 0;
+    padding-top: 32px;
+  }
+  .cluster-hero .container,
+  .cluster-breadcrumbs .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .cluster-hero__inner {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    -webkit-box-pack: start;
+        -ms-flex-pack: start;
+            justify-content: flex-start;
+    height: auto;
+    min-height: 0;
+    padding: 24px 24px 0;
+    border-radius: 15px;
+  }
+  .cluster-hero__content {
+    width: 100%;
+    max-width: none;
+    padding-bottom: 40px;
+  }
+  .cluster-hero__title {
+    margin: 0 0 16px;
+    font-size: 24px;
+    letter-spacing: -0.6px;
+    line-height: normal;
+  }
+  .cluster-hero__text {
+    font-size: 16px;
+    letter-spacing: -0.4px;
+    line-height: 1.4;
+  }
+  .cluster-hero__media {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    width: calc(100% + 48px);
+    margin-left: -24px;
+    height: auto;
+    /* Figma Intersect 328×259 — keep full arch photo visible */
+    aspect-ratio: 328 / 259;
+    border-radius: 0;
+    -webkit-transform: none;
+        -ms-transform: none;
+            transform: none;
+  }
+  .cluster-hero__image--desktop {
+    display: none;
+  }
+  .cluster-hero__image--mobile {
+    display: block;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: center center;
+       object-position: center center;
+  }
+
+  .cluster-breadcrumbs .breadcrumbs {
+    padding-top: 24px;
+    padding-bottom: 24px;
+    gap: 5px;
+  }
+  .cluster-breadcrumbs .breadcrumbs li {
+    margin-left: 0;
+    margin-right: 0;
+    padding: 10px 4px;
+    font-size: 16px;
+    letter-spacing: -0.4px;
+    line-height: 1.4;
+  }
+  .cluster-breadcrumbs .breadcrumb__separator {
+    margin: 0;
+    padding: 10px 4px;
+    font-size: 16px;
+    letter-spacing: -0.4px;
+    line-height: 1.4;
+  }
+  .cluster-breadcrumbs .breadcrumbs li a,
+  .cluster-breadcrumbs .breadcrumb__separator {
+    font-weight: 700;
+  }
+  .cluster-breadcrumbs .breadcrumbs li span {
+    font-weight: 300;
+    letter-spacing: -0.4px;
+  }
+}
+
+.cluster-breadcrumbs .breadcrumbs {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+/* Cluster intro — Figma 4842:20089 / mobile 4935:24106 */
+.cluster-intro {
+  position: relative;
+  background: #FFDCDE;
+  padding: 100px 0;
+  overflow: visible;
+}
+.cluster-intro__inner {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 150px;
+}
+.cluster-intro__heading {
+  width: 450px;
+  max-width: 32%;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+}
+.cluster-intro__label {
+  margin: 0 0 20px;
+  color: #E41B23;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+}
+.cluster-intro__title {
+  margin: 0;
+  color: #000;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 52px;
+}
+.cluster-intro__title span {
+  color: #E41B23;
+}
+.cluster-intro__text {
+  width: 810px;
+  max-width: 57.5%;
+}
+.cluster-intro__text p {
+  margin: 0 0 20px;
+  color: #191919;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 30px;
+}
+.cluster-intro__text p:last-child {
+  margin-bottom: 0;
+}
+.cluster-intro__lead {
+  font-weight: 700 !important;
+  line-height: 32px !important;
+}
+.cluster-intro__icon {
+  display: none;
+}
+@media (max-width: 1200px) {
+  .cluster-intro {
+    padding: 80px 0;
+  }
+  .cluster-intro__inner {
+    gap: 60px;
+  }
+  .cluster-intro__heading {
+    max-width: 38%;
+  }
+  .cluster-intro__title {
+    font-size: 42px;
+    line-height: 46px;
+  }
+  .cluster-intro__text {
+    max-width: 55%;
+  }
+  .cluster-intro__text p {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .cluster-intro__lead {
+    line-height: 30px !important;
+  }
+}
+@media (max-width: 991px) {
+  .cluster-intro {
+    padding: 64px 0;
+  }
+  .cluster-intro__inner {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 24px;
+  }
+  .cluster-intro__heading,
+  .cluster-intro__text {
+    width: 100%;
+    max-width: none;
+  }
+  .cluster-intro__title {
+    font-size: 40px;
+    line-height: 1.1;
+  }
+}
+@media (max-width: 768px) {
+  /* Figma 360: px16 py56, flex-col gap16, glasses top6 left286 */
+  .cluster-intro {
+    padding: 56px 0;
+  }
+  .cluster-intro .container {
+    position: relative;
+    padding-left: 16px;
+    padding-right: 16px;
+    overflow: visible;
+  }
+  .cluster-intro__inner {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: stretch;
+        -ms-flex-align: stretch;
+            align-items: stretch;
+    gap: 16px;
+  }
+  .cluster-intro__heading {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    max-width: none;
+  }
+  .cluster-intro__label {
+    margin: 0;
+    font-size: 16px;
+    letter-spacing: -0.4px;
+    line-height: 1.4;
+  }
+  .cluster-intro__title {
+    margin: 0;
+    color: #191919;
+    font-size: 36px;
+    line-height: 1.1;
+  }
+  .cluster-intro__text {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    max-width: none;
+  }
+  .cluster-intro__text p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.5;
+  }
+  .cluster-intro__lead {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+  }
+  .cluster-intro__icon {
+    display: block;
+    position: absolute;
+    /* Figma 4935:24112: 48 box centered in 61.5@ (302.4,6) rotate 20°;
+       tight SVG 41×32 — center on same point (333.2, 36.8) → top 20.8 / left 312.7
+       relative to content (py56, gutter16): top -35, right -10 */
+    top: -35px;
+    right: 2px;
+    width: 41px;
+    height: 32px;
+    -webkit-transform: rotate(20deg);
+        -ms-transform: rotate(20deg);
+            transform: rotate(20deg);
+    pointer-events: none;
+    z-index: 1;
+  }
+}
+
+/* Cluster job articles — Figma 4957:45685 */
+.cluster-job-articles {
+  padding: 100px 0 90px;
+  background: #fff;
+}
+.cluster-job-articles__intro {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 56px;
+}
+.cluster-job-articles__title {
+  margin: 0;
+  color: #000;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 52px;
+}
+.cluster-job-articles__title span {
+  color: #E41B23;
+}
+.cluster-job-articles__lead {
+  margin: 0;
+  width: 480px;
+  max-width: 34%;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+  color: #191919;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 27px;
+}
+.cluster-job-articles__group-header {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 20px;
+  margin-bottom: 50px;
+  border-bottom: 2px solid #EAEAEA;
+}
+.cluster-job-articles__group-heading {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+.cluster-job-articles__job-title {
+  margin: 0;
+  color: #191919;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 34px;
+}
+.cluster-job-articles__count {
+  display: inline-block;
+  padding: 5px 15px;
+  background: #FFDCDE;
+  border-radius: 50px;
+  color: #E41B23;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  white-space: nowrap;
+}
+.cluster-job-articles__view-all {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #E41B23;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 20px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.cluster-job-articles__view-all:hover {
+  text-decoration: underline;
+}
+.cluster-job-articles__view-all-icon {
+  display: block;
+  width: 20px;
+  height: 20px;
+  -webkit-transform: rotate(90deg);
+      -ms-transform: rotate(90deg);
+          transform: rotate(90deg);
+  -webkit-transition: -webkit-transform 0.25s ease;
+  transition: -webkit-transform 0.25s ease;
+  -o-transition: transform 0.25s ease;
+  transition: transform 0.25s ease;
+  transition: transform 0.25s ease, -webkit-transform 0.25s ease;
+}
+.cluster-job-articles__group.is-expanded .cluster-job-articles__view-all-icon {
+  -webkit-transform: rotate(-90deg);
+      -ms-transform: rotate(-90deg);
+          transform: rotate(-90deg);
+}
+/* Masonry offsets/gaps/enter animation — same as blog-overview (.articles-section) */
+@media (max-width: 1200px) {
+  .cluster-job-articles {
+    padding: 80px 0 70px;
+  }
+  .cluster-job-articles__title {
+    font-size: 42px;
+    line-height: 46px;
+  }
+  .cluster-job-articles__lead {
+    max-width: 40%;
+    font-size: 18px;
+    line-height: 26px;
+  }
+  .cluster-job-articles__job-title {
+    font-size: 30px;
+    line-height: 32px;
+  }
+  .cluster-job-articles__count {
+    font-size: 18px;
+  }
+  .cluster-job-articles__view-all {
+    font-size: 18px;
+  }
+}
+@media (max-width: 991px) {
+  .cluster-job-articles__intro {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .cluster-job-articles__lead {
+    width: 100%;
+    max-width: none;
+  }
+  .cluster-job-articles__group-header {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .cluster-job-articles__group-heading {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+@media (max-width: 768px) {
+  /* Figma 4935:24113 — stacked: title, lead, group, cards, button */
+  .cluster-job-articles {
+    padding: 56px 0;
+  }
+  .cluster-job-articles .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .cluster-job-articles__intro {
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  .cluster-job-articles__title {
+    width: 100%;
+    color: #191919;
+    font-size: 24px;
+    letter-spacing: -0.6px;
+    line-height: normal;
+  }
+  .cluster-job-articles__lead {
+    color: #000;
+    font-size: 16px;
+    letter-spacing: -0.4px;
+    line-height: 1.4;
+  }
+  .cluster-job-articles__group {
+    position: relative;
+    /* space for centered “Bekijk alle” under cards */
+    padding-bottom: 36px;
+  }
+  .cluster-job-articles__group-header {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+    border-bottom-width: 1px;
+  }
+  .cluster-job-articles__group-heading {
+    -webkit-box-flex: 1;
+        -ms-flex: 1 1 auto;
+            flex: 1 1 auto;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+  }
+  .cluster-job-articles__job-title {
+    color: #000;
+    font-size: 20px;
+    line-height: normal;
+  }
+  .cluster-job-articles__count {
+    padding: 4px 12px;
+    font-size: 14px;
+    letter-spacing: -0.35px;
+    line-height: normal;
+  }
+  .cluster-job-articles__view-all {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+    margin: 0 auto;
+    gap: 8px;
+    font-size: 16px;
+    letter-spacing: -0.4px;
+    line-height: 1.4;
+  }
+  .cluster-job-articles__view-all-icon {
+    width: 24px;
+    height: 24px;
+  }
+  .cluster-job-articles .articles-grid--masonry {
+    gap: 24px;
+    padding-bottom: 12px;
+  }
+  .cluster-job-articles .articles-grid__col,
+  .cluster-job-articles .articles-grid__col--offset-md,
+  .cluster-job-articles .articles-grid__col--offset-sm {
+    gap: 24px;
+  }
+  .cluster-job-articles .article__item--overview .category-tag,
+  .cluster-job-articles .article__item--overview .article-date {
+    font-size: 15px;
+  }
+  /* Figma mobile cards have no paperclips */
+  .cluster-job-articles .article__item--clip:after,
+  .cluster-job-articles .article__item--clip-right:after {
+    display: none;
+  }
+}
