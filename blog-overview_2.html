@@ -987,7 +987,7 @@
           <div class="empty-filters__text">Er zijn geen artikelen die aan deze filters voldoen. Pas je filters aan of wis ze om alle artikelen te zien.</div>
 </div>
 
-        <!-- Figma 4984:25460 — first 9 in DOM order = design masonry columns -->
+        
         <div class="articles-grid articles-grid--masonry">
           <div class="articles-grid__col">
             <div class="col-lg-4" data-category="professionals" data-domein="sociaal" data-functietitel="consulent">
@@ -1122,7 +1122,7 @@
                 </div>
               </a>
             </div>
-            <!-- extras after design 9 so initial batch matches Figma -->
+            
             <div class="col-lg-4" data-category="opdrachtgevers" data-domein="detaichering" data-functietitel="manager">
               <a href="" class="card article__item article__item--overview">
                 <img src="img/blog/card-banner-3.png" alt="" class="article__img">
@@ -1751,8 +1751,7 @@ window.addEventListener('resize', () => {
 
   function updateResultsModeUI() {
     document.body.classList.toggle('blog-overview--search-results', resultsMode);
-    // Mobile (Figma 4996:50991): keep "Alle artikelen" title.
-    // Desktop: "Resultaten voor …". Clear control stays on both.
+
     if (categoriesTitle) {
       if (resultsMode && searchTerm && !isMobileLayout()) {
         categoriesTitle.innerHTML =
@@ -1886,7 +1885,7 @@ window.addEventListener('resize', () => {
     });
   }
 
-  // Popular cards shown under the search no-results message (Figma).
+ 
   const POPULAR_FALLBACK_TITLES = [
     'Vrije dagen 2025 - Alle Feestdagen 2025 op een rijtje',
     'All about the position: Behavioral Scientist',

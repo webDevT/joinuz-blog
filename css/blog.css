@@ -1448,7 +1448,7 @@
 }
 .blog-overview-pattern {
   position: absolute;
-  /* Figma: glasses y=1636, title y=1790 → keep glasses ~154px above title */
+ 
   top: -100px;
   bottom: 0;
   left: 64px;
@@ -2082,7 +2082,7 @@
       width: 14px;
       height: 14px;
     }
-    /* Mobile Figma: first row without tilt */
+
     .theme-polaroids > .theme-polaroid:nth-child(1),
     .theme-polaroids > .theme-polaroid:nth-child(2) {
       -webkit-transform: none;
