@@ -1,3 +1,54 @@
+/* Decorative side pattern (Figma cluster-line) — left gutter, desktop only */
+.blog-overview {
+  position: relative;
+}
+.cluster-main-pattern {
+  position: absolute;
+  top: 510px;
+  bottom: 420px;
+  /* Stick to the left of .container (max 1440, pad 20) with a fixed 24px gap */
+  left: calc(max(20px, 50% - 700px) - 260px + 28px);
+  z-index: 2;
+  width: 260px;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
+}
+.cluster-main-pattern__img {
+  display: block;
+  width: 260px;
+  height: auto;
+  max-width: none;
+}
+.blog-overview .cluster-hero,
+.blog-overview .cluster-breadcrumbs,
+.blog-overview .cluster-intro,
+.blog-overview .cluster-job-articles,
+.blog-overview .cluster-verdieping,
+.blog-overview .cluster-checklist,
+.blog-overview .cluster-expect,
+.blog-overview .cluster-themes,
+.blog-overview .contact-banner {
+  position: relative;
+  z-index: 1;
+}
+.blog-overview .cluster-job-articles--accent {
+  z-index: 3;
+}
+@media (max-width: 1199px) {
+  .cluster-main-pattern {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cluster-main-pattern {
+    display: none;
+  }
+}
+
 .cluster-hero {
   margin-top: 60px;
   margin-bottom: 0;
