@@ -281,8 +281,8 @@
 
 .cluster-intro {
   position: relative;
-  background: #FFDCDE;
-  padding: 100px 0;
+  background: transparent;
+  padding: 0;
   overflow: visible;
 }
 .cluster-intro__inner {
@@ -296,11 +296,16 @@
   -webkit-box-pack: justify;
       -ms-flex-pack: justify;
           justify-content: space-between;
-  gap: 150px;
+  gap: 50px;
+  padding: 100px 50px;
+  background: #FFDCDE;
+  border-radius: 25px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
 }
 .cluster-intro__heading {
   width: 450px;
-  max-width: 32%;
+  max-width: 36%;
   -ms-flex-negative: 0;
       flex-shrink: 0;
 }
@@ -323,7 +328,7 @@
 }
 .cluster-intro__text {
   width: 810px;
-  max-width: 57.5%;
+  max-width: 62%;
 }
 .cluster-intro__text p {
   margin: 0 0 20px;
@@ -344,10 +349,11 @@
 }
 @media (max-width: 1200px) {
   .cluster-intro {
-    padding: 80px 0;
+    padding: 0;
   }
   .cluster-intro__inner {
-    gap: 60px;
+    gap: 40px;
+    padding: 80px 40px;
   }
   .cluster-intro__heading {
     max-width: 38%;
@@ -369,7 +375,7 @@
 }
 @media (max-width: 991px) {
   .cluster-intro {
-    padding: 64px 0;
+    padding: 0;
   }
   .cluster-intro__inner {
     -webkit-box-orient: vertical;
@@ -377,6 +383,7 @@
         -ms-flex-direction: column;
             flex-direction: column;
     gap: 24px;
+    padding: 64px 32px;
   }
   .cluster-intro__heading,
   .cluster-intro__text {
@@ -390,7 +397,7 @@
 }
 @media (max-width: 768px) {
   .cluster-intro {
-    padding: 56px 0;
+    padding: 0;
   }
   .cluster-intro .container {
     position: relative;
@@ -407,6 +414,8 @@
         -ms-flex-align: stretch;
             align-items: stretch;
     gap: 16px;
+    padding: 32px 24px;
+    border-radius: 15px;
   }
   .cluster-intro__heading {
     display: -webkit-box;
@@ -459,7 +468,7 @@
     display: block;
     position: absolute;
     top: -35px;
-    right: 2px;
+    right: 16px;
     width: 41px;
     height: 32px;
     -webkit-transform: rotate(20deg);
@@ -478,13 +487,14 @@
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: end;
-      -ms-flex-align: end;
-          align-items: flex-end;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
-  gap: 40px;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  gap: 16px;
   margin-bottom: 56px;
 }
 .cluster-job-articles__title {
@@ -499,10 +509,8 @@
 }
 .cluster-job-articles__lead {
   margin: 0;
-  width: 480px;
-  max-width: 34%;
-  -ms-flex-negative: 0;
-      flex-shrink: 0;
+  width: auto;
+  max-width: none;
   color: #191919;
   font-size: 20px;
   font-weight: 300;
@@ -605,7 +613,6 @@
     line-height: 46px;
   }
   .cluster-job-articles__lead {
-    max-width: 40%;
     font-size: 18px;
     line-height: 26px;
   }
@@ -953,6 +960,13 @@
   gap: 20px;
   width: 800px;
   max-width: 57%;
+}
+@media (min-width: 1200px) {
+  .cluster-verdieping__content {
+    padding-left: 40px;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+  }
 }
 .cluster-verdieping__label {
   margin: 0;
@@ -1480,9 +1494,9 @@
 .cluster-expect__title {
   margin: 0;
   color: #fff;
-  font-size: 36px;
+  font-size: 52px;
   font-weight: 700;
-  line-height: 44px;
+  line-height: 52px;
 }
 .cluster-expect__list {
   display: -webkit-box;
@@ -1517,8 +1531,8 @@
 .cluster-expect__item-text {
   color: #fff;
   font-size: 20px;
-  font-weight: 700;
-  line-height: 24px;
+  font-weight: 300;
+  line-height: 30px;
 }
 .cluster-expect__btn {
   display: -webkit-inline-box;
@@ -1579,8 +1593,8 @@
     max-width: 52%;
   }
   .cluster-expect__title {
-    font-size: 30px;
-    line-height: 38px;
+    font-size: 42px;
+    line-height: 46px;
   }
   .cluster-expect__item-text,
   .cluster-expect__label {
@@ -1605,6 +1619,10 @@
   .cluster-expect__content {
     width: 100%;
     max-width: none;
+  }
+  .cluster-expect__title {
+    font-size: 36px;
+    line-height: 40px;
   }
   .cluster-expect__media {
     width: 100%;
@@ -1646,8 +1664,9 @@
   }
   .cluster-expect__item-text {
     font-size: 16px;
+    font-weight: 300;
     letter-spacing: -0.4px;
-    line-height: 1.4;
+    line-height: 1.5;
   }
   .cluster-expect__btn {
     width: 100%;
